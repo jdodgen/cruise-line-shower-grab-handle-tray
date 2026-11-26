@@ -28,15 +28,16 @@ tray_parms = [
 9    Y_dovetail
 10   loop Y adjustment
 11   mount_offset 
+12 tray_fillet_radius
 ] */
-// library of trays 0   1     2      3     4     5       6     7   8      9     10    11
-soap_tray =        [90, 20,  true,  -2, true,  false,   true, 72, false, false, 14.5,   0];
-loop =             [0, 20,   false,  0, false, false,  true, 0, false, false,  30,     0];
-soap_mount_tray =  [90, 20,  true,   0, false,  false,  false,72, false, true,    0,    0];
-short_mount_tray = [110, 40, false, -2, false, false,  false, 92, false, true,   0,    0];
-short_tray =       [130, 40, false, -2, false, true,   true, 72, false, false,   0,    0];
-long_tray =        [180, 40, false, -2, false, true,   false, 63, true, false, 23.4,  0.5];
-long_mount_tray = [180, 40, false, -2, false, false,  false, 63, false, true,    0,    0];
+// library of trays 0   1     2      3     4     5       6     7   8      9     10    11  12
+soap_tray =        [103, 20,  true,  -2, true,  false,   true, 62, false, false, 14.5,   0, 8.5];
+loop =            [0, 20,   false,  0, false, false,  true, 0, false, false,  30,     0, 15];
+soap_mount_tray = [90, 20,  true,   0, false,  false,  false,72, false, true,    0,    0,15];
+short_mount_tray =[110, 40, false, -2, false, false,  false, 92, false, true,   0,    0,15];
+short_tray =      [130, 40, false, -2, false, true,   true, 72, false, false,   0,    0,15];
+long_tray =       [180, 40, false, -2, false, true,   false, 63, true, false, 23.4,  0.5,15];
+long_mount_tray = [180, 40, false, -2, false, false,  false, 63, false, true,    0,    0,15];
 // end of library 
 
 tray_parms = 
@@ -61,6 +62,7 @@ side_loops = tray_parms[8];
 y_dovetail = tray_parms[9];
 loop_y_adj = tray_parms[10];
 mount_offset = tray_parms[11];
+tray_fillet_radius=tray_parms[12];
 
 // common values
 // razer loop
@@ -70,7 +72,6 @@ razer_width = 24;
 tray_wall = 4;
 tray_floor = tray_wall/2;
 
-tray_fillet_radius=15;
 
 // shring tray width so It fits inside another tray
 echo("is_nesting", is_nesting);
